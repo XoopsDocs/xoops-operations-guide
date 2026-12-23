@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS Operations Guide
+  structure:
+    - type: space
+      key: space-xoops-operations-guide
+      title: XOOPS Operations Guide
+      path: xoops-operations-guide
+      default: true
+      content:
+        directory: ./
